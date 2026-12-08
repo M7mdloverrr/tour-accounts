@@ -3,7 +3,7 @@
  "users": [
   {
    "id": "U1",
-   "name": "Admin",
+   "name": "Ruslan",
    "role": "admin",
    "salt": "SMbJ6LHNkOnGv5gT8jN1Sg==",
    "iter": 310000,
