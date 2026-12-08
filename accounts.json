@@ -9,6 +9,15 @@
    "iter": 310000,
    "iv": "pVDYIKisWg4nnDLQ",
    "ct": "axmgP5IU9v0euP9Ha3f+oi4DNK4SO0W1lBczFoDTfYHLhDoj495+Zgja5ro+TpjGA2j3CefJztJ74yPwzWb4KR13jnC4MMc7Q0Vuy/yxygHxt8OMwG67pic2q55Ik6CyjyNOU1nxFES3S5Kcovrvi+0uJwKYighKlyI="
+  },
+  {
+   "id": "U1796728531514543",
+   "name": "TestWorker",
+   "role": "worker",
+   "salt": "HYBM5VqBCo6K4ekoQXGnfw==",
+   "iter": 310000,
+   "iv": "3C15VE6n7Z611E2t",
+   "ct": "MvszfIfahd/qnfa3LWLEDewapVDjEiDj7zJKga9qVqLJEeas3vTD0dJYozwnMeedhDStMFmTDx16sjxOnsRWCgWbhWLG4/1eyecYIPOm0WQWlWhWLVCI02+wg6LKOexpEryTPGtc7IV+3iTT2tmQn30trkZtjGNVZg=="
   }
  ]
 }
