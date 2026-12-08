@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "users": [
+  {
+   "id": "U1",
+   "name": "Admin",
+   "role": "admin",
+   "salt": "/t9kMnkWK2lM/NwfLSB7kA==",
+   "iter": 310000,
+   "iv": "pVDYIKisWg4nnDLQ",
+   "ct": "axmgP5IU9v0euP9Ha3f+oi4DNK4SO0W1lBczFoDTfYHLhDoj495+Zgja5ro+TpjGA2j3CefJztJ74yPwzWb4KR13jnC4MMc7Q0Vuy/yxygHxt8OMwG67pic2q55Ik6CyjyNOU1nxFES3S5Kcovrvi+0uJwKYighKlyI="
+  }
+ ]
+}
